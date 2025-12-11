@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Kenia&family=Meow+Script&family=Orbitron:wght@400..900&family=Titan+One&family=Yellowtail&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="wrapper">
+                <div class="score-section">
+                    <h1>HOME</h1>
+                    <div id="home-el">0</div>
+                    <div>
+                        <button id="btn" onclick="SAdd1()">+1</button>
+                        <button id="btn" onclick="SAdd2()">+2</button>
+                        <button id="btn" onclick="SAdd3()">+3</button>
+                    </div>
+                    <div>
+                        <button id="reset-btn" onclick="reset1()">RESET</button>
+                    </div>
+                </div>
+                <div class="score-section">
+                    <h1>GUEST</h1>
+                    <div id="guest-el">0</div>
+                    <div>
+                        <button id="btn" onclick="GAdd1()">+1</button>
+                        <button id="btn" onclick="GAdd2()">+2</button>
+                        <button id="btn" onclick="GAdd3()">+3</button>
+                </div>
+                <div>
+                    <button id="reset-btn" onclick="reset2()">RESET</button>
+                </div>
+        </div>
+        <script src="practice.js"></script>
+    </body>
+</html>
